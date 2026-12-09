@@ -2,6 +2,8 @@
 
 Master vectors, matrices, and transformations. The essential mathematical foundation for understanding how ML algorithms work under the hood.
 
+![Certificate](data/certificates/TensorTonic-Linear-Algebra-Study-Plan-certificate.png)
+
 ## What you'll learn
 
 Linear algebra is the language of machine learning: data, weights and activations are all vectors and matrices. This plan has 30 problems in five sections, from vector operations to matrix decompositions and their use in ML methods such as PCA and attention.
