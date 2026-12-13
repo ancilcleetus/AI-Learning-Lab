@@ -26,4 +26,4 @@ Discover how to scale RAG systems using vector databases. Learn to preprocess do
 
 Enhance your RAG pipeline with advanced retrieval techniques. Implement hybrid retrieval, iterative query refinement, and context summarization. Constrain LLM outputs to retrieved context, ensuring accuracy and minimizing hallucinations in final responses.
 
-![Certificate](data/certificates/04_Beyond_Basic_RAG_Improving_Our_Pipeline.ipynb-certificate.png)
+![Certificate](data/certificates/04_Beyond_Basic_RAG_Improving_Our_Pipeline-certificate.png)
