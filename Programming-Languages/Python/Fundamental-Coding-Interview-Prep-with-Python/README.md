@@ -1,4 +1,4 @@
-# **Fundamental Coding Interview Prep with Python**
+# **Fundamental Coding Interview Prep with Python — Learning Path**
 
 Immerse yourself in the comprehensive world of Python programming to navigate the challenges of technical assessments at renowned tech companies. This path focuses on Python, aiming to prepare you with a solid knowledge of Python syntax, algorithms, data structures, and problem-solving strategies.
 

@@ -1,4 +1,4 @@
-# **Mathematical Foundations for Deep Learning**
+# **Mathematical Foundations for Deep Learning — Learning Path**
 
 Unlock the power of machine learning with our expertly crafted courses in Linear Algebra, Calculus, Optimization Algorithms, and Probability & Statistics. Gain hands-on experience with essential mathematical tools and techniques, making complex models intuitive and optimization more effective.
 

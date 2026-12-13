@@ -1,4 +1,4 @@
-# **Introduction to Programming with Python**
+# **Introduction to Programming with Python — Learning Path**
 
 Start your Python programming journey with this travel-themed learning path built for beginners. Progress from “Hello, World!” to loops and functions over this series of 5 fun courses.
 

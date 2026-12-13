@@ -1,4 +1,4 @@
-# **Deep Dive into Numpy and Pandas**
+# **Deep Dive into Numpy and Pandas — Learning Path**
 
 This learning path is crafted for those seeking a deep understanding of Numpy and Pandas, two cornerstone libraries in data science. These courses will immerse you in the powerful features of Numpy for numerical computing and Pandas for data manipulation.
 

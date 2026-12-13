@@ -1,4 +1,4 @@
-# **Foundations of Retrieval Augmented Generation (RAG) Systems**
+# **Foundations of Retrieval Augmented Generation (RAG) Systems — Learning Path**
 
 Learn the essentials of Retrieval-Augmented Generation (RAG) to enhance text generation accuracy. This path covers RAG basics, vector databases, semantic retrieval with embeddings, and building a complete RAG pipeline.
 
