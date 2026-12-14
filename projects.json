@@ -1,10 +1,10 @@
 [
   {
-    "name": "Customer Churn Prediction",
-    "pitch": "Predicting customer churn through the full ML lifecycle — from raw data to a live, monitored model in production.",
+    "name": "Electricity Demand Forecasting",
+    "pitch": "Day-ahead hourly electricity demand forecasting on three years of real Portuguese consumption data — honest baselines, leakage-free features and walk-forward validation, building toward a deployed, monitored service.",
     "status": "in-progress",
-    "stack": ["Python", "NumPy", "Pandas", "Scikit Learn"],
-    "github": "https://github.com/ancilcleetus/Customer-Churn-Prediction",
+    "stack": ["Python", "NumPy", "Pandas", "PyTorch"],
+    "github": "https://github.com/ancilcleetus/Electricity-Demand-Forecasting",
     "demo": null
   }
 ]
