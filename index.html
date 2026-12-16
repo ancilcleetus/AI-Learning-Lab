@@ -451,7 +451,7 @@
         <div class="value v-info reveal">
           <span class="pill">What this is</span>
           <p class="stmt">A structured curriculum for AI Engineering, from foundations to frontier.</p>
-          <p class="sub">Ten learning tracks — Maths, Programming Languages, Tools, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing (NLP), Generative AI, Physical AI, and Production AI — each broken into sub-topics so progress is always visible.</p>
+          <p class="sub">Eleven learning tracks — Maths, Programming Languages, Tools, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing (NLP), Generative AI, Agentic AI, Physical AI, and Production AI — each broken into sub-topics so progress is always visible.</p>
         </div>
         <div class="value v-success reveal">
           <span class="pill">The method</span>
@@ -540,8 +540,9 @@
   const CHEV = '<svg class="chev tree-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>';
   // Colour order follows the README track order. Chosen so neighbouring cards are always clearly different:
   // Maths, Programming Languages, Tools, Machine Learning, Deep Learning, Computer Vision,
-  // Natural Language Processing, Generative AI, Physical AI, Production AI
-  const ACCENTS = ['info', 'success', 'warning', 'danger', 'violet', 'teal', 'clay', 'lime', 'slate', 'pink'];
+  // Natural Language Processing, Generative AI, Agentic AI, Physical AI, Production AI
+  // Agentic AI deliberately repeats Deep Learning's violet (four cards apart); every other track has its own colour.
+  const ACCENTS = ['info', 'success', 'warning', 'danger', 'violet', 'teal', 'clay', 'lime', 'violet', 'slate', 'pink'];
 
   function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
