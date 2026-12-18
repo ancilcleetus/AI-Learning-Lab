@@ -9,7 +9,7 @@ Agent applications go beyond single-turn chat into multi-step loops that call to
 * **AI & Backend Engineers**: Implement ReAct loops, JSON tool dispatchers, parallel DAG executors, MCP/A2A integrations, and loop-termination guards.
 * **Systems & Platform Architects**: Design context compaction, progressive tool loading, stateful checkpoints, human-in-the-loop approval gates, and OpenTelemetry traces.
 
-## Chapter 1: What Is an AI Agent? Architecture, Core Components & How Agents Work ![100%](https://geps.dev/progress/100) [![Open in GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat)](01_What_is_an_AI_Agent.html) [![Open Interactive Chapter](https://img.shields.io/badge/Open-Visual%20Book-4f46e5?logo=html5&logoColor=white&style=flat)](https://ancilcleetus.github.io/AI-Learning-Lab/Agentic-AI/AIMLCode-Agentic-AI-Visual-Book/01_What_is_an_AI_Agent.html)
+## Chapter 1: What Is an AI Agent? Architecture, Core Components & How Agents Work ![100%](https://geps.dev/progress/100) [![Open in GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat)](01_What_is_an_AI_Agent.html) [![Open Interactive Chapter](https://img.shields.io/badge/Open-Interactive%20Chapter-4f46e5?logo=html5&logoColor=white&style=flat)](https://ancilcleetus.github.io/AI-Learning-Lab/Agentic-AI/AIMLCode-Agentic-AI-Visual-Book/01_What_is_an_AI_Agent.html)
 
 A beginner-first, production-grade breakdown of the 4 pillars of an AI agent—Brain (LLM), Tools, Memory, and Control Loop—and how agents differ from chatbots and RAG
 
